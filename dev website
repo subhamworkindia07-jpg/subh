@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lunar Technologies</title>
+<style>
+body {font-family: Arial; margin:0;}
+header {background:#0a2540; color:white; padding:15px; text-align:center;}
+nav {background:#333; padding:10px; text-align:center;}
+nav a {color:white; margin:10px; text-decoration:none;}
+section {padding:40px;}
+footer {background:#0a2540; color:white; text-align:center; padding:10px;}
+#chatbox {
+ position:fixed;
+ bottom:20px;
+ right:20px;
+ width:300px;
+ background:white;
+ border:1px solid #ccc;
+ border-radius:10px;
+ display:flex;
+ flex-direction:column;
+}
+#messages {height:200px; overflow:auto; padding:10px;}
+#input {display:flex;}
+#input input {flex:1; padding:10px; border:none; border-top:1px solid #ccc;}
+#input button {padding:10px; border:none; background:#0a2540; color:white;}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Lunar Technologies</h1>
+<p>Medical Equipment & Services</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Products</a>
+<a href="#">Services</a>
+<a href="#">Contact</a>
+</nav>
+
+<section>
+<h2>Welcome</h2>
+<p>We provide high quality neonatal and medical devices.</p>
+</section>
+
+<section>
+<h2>Products</h2>
+<ul>
+<li>Resuscitator AD3000-TPB</li>
+<li>Oxygen Concentrators</li>
+<li>Medical Accessories</li>
+</ul>
+</section>
+
+<section>
